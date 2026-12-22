@@ -317,7 +317,8 @@ body{background:var(--paper);color:#3c3020}
   border:1px solid #d0a64f;
   box-shadow:0 24px 60px rgba(110,78,25,.14);
 }
-.hero-logo-panel img{width:100%;height:100%;object-fit:contain;mix-blend-mode:screen;filter:contrast(1.9) saturate(1.35) brightness(.78);transform:scale(1.08);transform-origin:center}
+.hero-logo-panel{background:#17130e}
+.hero-logo-panel img{width:100%;height:100%;object-fit:contain;mix-blend-mode:normal;filter:none;transform:none}
 .hero-caption{
   right:0;bottom:0;background:#d5aa4d;color:#3c3020;
   padding:13px 19px;box-shadow:5px 5px 0 #b78324;
