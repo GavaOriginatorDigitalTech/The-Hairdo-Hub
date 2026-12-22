@@ -87,3 +87,121 @@ body{background:var(--paper);color:var(--ink)}
 .photo-viewer-close:focus-visible{outline:3px solid #a64f36;outline-offset:3px}
 @media(max-width:600px){.photo-viewer{padding:12px}.photo-viewer-panel{max-height:calc(100vh - 24px)}.photo-viewer-image{height:58vh}.photo-viewer-caption{padding:15px 17px 18px}.photo-viewer-title{font-size:27px}}
 @media(hover:none){.wave-image:after,.style-card-image:after{opacity:1;transform:none}}
+
+
+/* FINAL BRAND POLISH — brighter berry, soft pink and clear contrast */
+:root{
+  --paper:#f7eee7;
+  --white:#fffdfb;
+  --ink:#29212a;
+  --muted:#625763;
+  --wine:#76264f;
+  --rose:#e49aa9;
+  --blush:#f1d8df;
+  --line:#e2cbd2;
+}
+body{background:var(--paper);color:var(--ink)}
+.announcement{background:#76264f;color:#fff8fb}
+.announcement span{color:#f4b7c5}
+.header{background:rgba(255,253,251,.97);border-color:#e5cbd4}
+.brand-mark{background:#76264f;color:#fff}
+.brand-name{text-transform:none;color:#29212a}
+.brand-name small{color:#625763}
+.nav{color:#392d38}
+.nav a:hover,.nav a:focus-visible{color:#76264f}
+.nav-cta{background:#76264f;color:#fff}
+.nav-cta:hover{background:#5e1d3d;color:#fff}
+.hero{background:linear-gradient(105deg,#f7eee7 0%,#fff9f7 57%,#f4dfe5 100%)}
+.hero h1{color:#29212a}
+.hero h1 em,.section-top h2 em,.about-copy h2 em,.contact-inner h2 em{color:#a52e62}
+.hero-intro{color:#514653}
+.hero-visual:after{border-color:#c34c7b}
+.hero-caption{background:#fff;color:#29212a;box-shadow:5px 5px 0 #e49aa9}
+.hero-caption strong{color:#76264f}
+.vertical-label{color:#6d5364}
+.eyebrow{color:#922653}
+.button-dark,.button-light{background:#76264f;color:#fff;border:1px solid #76264f}
+.button-dark:hover,.button-light:hover{background:#5e1d3d;color:#fff}
+.text-link{color:#76264f;border-color:#c34c7b}
+.hero-note{color:#625763}
+.note-line{background:#c34c7b}
+.welcome-strip{border-color:#e2cbd2}
+.welcome-strip p{color:#76264f}
+.welcome-strip span{color:#625763}
+.section-intro{color:#625763}
+.wave-card{background:transparent}
+.wave-image,.wave-feature .wave-image{background:#efdce2}
+.wave-info h3{color:#29212a}
+.wave-info p{color:#625763}
+.wave-info>a,.service-row>a{color:#8b2454;border-color:#d18ba1}
+.product-number{color:#8b2454}
+.shop-note{background:#f1dfe4;border-left-color:#a52e62}
+.shop-note-icon{background:#76264f;color:#fff}
+.shop-note strong{color:#76264f}
+.shop-note p{color:#514653}
+.button-outline{border-color:#76264f;color:#76264f;background:#fffdfb}
+.button-outline:hover{background:#76264f;color:#fff}
+.services-section{background:#f0dfe4}
+.service-list,.service-row{border-color:#d9bac6}
+.service-no{color:#a52e62}
+.service-row h3{color:#392d38}
+.service-row p{color:#625763}
+.style-card{background:transparent}
+.style-card-image{background:#efdce2}
+.style-card-number{background:#fff;color:#76264f}
+.style-card-arrow{background:#76264f;color:#fff}
+.style-card-copy>span{color:#922653}
+.style-card-copy h3{color:#29212a}
+.style-card-copy p{color:#625763}
+.style-card-copy>a{color:#76264f;border-color:#d18ba1}
+.style-gallery-cta{background:#76264f}
+.style-gallery-cta h3{color:#fff}
+.style-gallery-cta h3 em{color:#f4b7c5}
+.style-gallery-cta p{color:#fff0f4}
+.style-gallery-cta .eyebrow{color:#ffd0da}
+.about-section{background:#352735;color:#fff}
+.about-image{background:#5c4053}
+.about-copy h2{color:#fff}
+.about-copy h2 em{color:#f4b7c5}
+.about-copy>p:not(.eyebrow){color:#f4eaf0}
+.about-copy .eyebrow{color:#f4b7c5}
+.about-copy .text-link{color:#fff;border-color:#f4b7c5}
+.faq-grid details{border-color:#e2cbd2}
+.faq-grid summary{color:#76264f}
+.faq-grid details p{color:#625763}
+.contact-section{background:#a52e62}
+.contact-inner h2{color:#fff}
+.contact-inner h2 em{color:#ffd2dc}
+.contact-inner>div:first-child>p:last-child{color:#fff0f4}
+.contact-panel{background:#fffdfb}
+.contact-panel h3{color:#76264f}
+.contact-panel p{color:#514653}
+.panel-label{color:#922653}
+.email-link{color:#76264f}
+.footer{background:#29212a}
+.footer .brand-mark{background:#e49aa9;color:#29212a}
+.footer-main>p,.footer-contact{color:#f2e8ed}
+.footer-bottom{border-color:#ffffff35;color:#e6d9e1}
+.floating-whatsapp{background:#e49aa9;color:#29212a;border:1px solid #76264f}
+.floating-whatsapp:hover{background:#f1c0ca}
+.photo-viewer{background:rgba(35,22,33,.92)}
+.photo-viewer-panel{background:#fffdfb}
+.photo-viewer-category{color:#922653}
+.photo-viewer-title{color:#29212a}
+.photo-viewer-caption p{color:#625763}
+.photo-viewer-close{background:#76264f;color:#fff}
+.photo-viewer-close:focus-visible,.wave-image:focus-visible,.style-card-image:focus-visible{outline-color:#e49aa9}
+.wave-image:after,.style-card-image:after{background:#fffdfb;color:#76264f;border:1px solid #e49aa9}
+.image-disclaimer,.service-footnote{color:#625763}
+@media(max-width:680px){
+  .header{background:#fffdfb}
+  .nav{background:#fffdfb;border-color:#e2cbd2}
+  .nav a{color:#392d38}
+  .nav .nav-cta{color:#fff}
+  .hero{background:linear-gradient(160deg,#f7eee7,#f4dfe5)}
+  .welcome-strip{border-color:#e2cbd2}
+  .service-row{border-color:#d9bac6}
+}
+@media(prefers-reduced-motion:reduce){
+  .style-card,.style-card-image img,.wave-image img{transition:none!important}
+}
