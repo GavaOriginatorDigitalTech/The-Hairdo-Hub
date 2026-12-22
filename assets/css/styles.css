@@ -246,3 +246,25 @@ body{background:var(--paper);color:var(--ink)}
   .hero-visual .hero-image img,.hero-caption{animation:none}
   .wave-image img,.style-card-image img,.wave-image .image-arrow,.style-card-arrow,.button span,.nav-cta span,.text-link span{transition:none}
 }
+
+
+/* WhatsApp appointment request form */
+.contact-panel{max-width:620px}
+.booking-form{display:grid;gap:15px;margin-top:22px}
+.booking-field{display:grid;gap:7px;min-width:0}
+.booking-field label{color:#392d38;font:700 11px/1.4 Manrope,Arial,sans-serif;letter-spacing:.02em}
+.booking-field label span{font-weight:400;color:#756675}
+.booking-field input,.booking-field select,.booking-field textarea{width:100%;min-height:47px;padding:12px 13px;border:1px solid #d9bac6;border-radius:2px;background:#fff;color:#29212a;font:400 12px/1.5 Manrope,Arial,sans-serif;outline:none}
+.booking-field textarea{resize:vertical;min-height:88px}
+.booking-field input:focus,.booking-field select:focus,.booking-field textarea:focus{border-color:#76264f;box-shadow:0 0 0 3px #e49aa944}
+.booking-fields-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.booking-submit{width:100%;justify-content:center;gap:10px;cursor:pointer;font:700 11px Manrope,Arial,sans-serif}
+.booking-submit svg,.contact-whatsapp-link svg,.floating-whatsapp svg{width:20px;height:20px;flex:0 0 20px}
+.booking-submit span{font-size:17px}
+.booking-note{margin:0!important;color:#625763!important;font-size:10px!important;line-height:1.6!important}
+.contact-whatsapp-link{display:flex;align-items:center;gap:9px;margin-top:18px;color:#76264f;font:700 11px Manrope,Arial,sans-serif;text-decoration:none}
+.contact-whatsapp-link:hover{text-decoration:underline}
+.contact-whatsapp-link svg{width:19px;height:19px}
+.floating-whatsapp{display:flex;align-items:center;gap:9px}
+.floating-whatsapp svg{width:21px;height:21px}
+@media(max-width:600px){.booking-fields-row{grid-template-columns:1fr}.contact-panel{padding:24px 19px}.booking-submit{padding:14px 12px;font-size:10px}}
