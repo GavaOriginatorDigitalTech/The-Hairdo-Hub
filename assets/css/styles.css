@@ -205,3 +205,44 @@ body{background:var(--paper);color:var(--ink)}
 @media(prefers-reduced-motion:reduce){
   .style-card,.style-card-image img,.wave-image img{transition:none!important}
 }
+
+
+/* Editorial motion: reveal key headings as visitors move through the page */
+.motion-heading{
+  opacity:0;
+  transform:translate3d(0,26px,0);
+  filter:blur(3px);
+  transition:opacity .75s ease,transform .85s cubic-bezier(.2,.75,.25,1),filter .75s ease;
+}
+.motion-heading.is-visible{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+.motion-heading em{
+  background-image:linear-gradient(transparent 88%,rgba(228,154,169,.72) 88%);
+  background-repeat:no-repeat;
+  background-position:0 100%;
+  background-size:0 100%;
+  transition:background-size 1s cubic-bezier(.2,.7,.2,1) .25s;
+}
+.motion-heading.is-visible em{background-size:100% 100%}
+.motion-item{
+  opacity:0;
+  transform:translate3d(0,22px,0);
+  transition:opacity .65s ease,transform .75s cubic-bezier(.2,.75,.25,1);
+  transition-delay:var(--motion-delay,0ms);
+}
+.motion-item.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.hero-visual .hero-image img{animation:hero-image-breathe 12s ease-in-out infinite alternate;transform-origin:center}
+.hero-caption{animation:caption-drift 6s ease-in-out infinite}
+.wave-image img,.style-card-image img{transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .6s ease}
+.wave-image:hover img,.style-card-image:hover img{transform:scale(1.055);filter:saturate(1.06)}
+.wave-image .image-arrow,.style-card-arrow{transition:transform .35s ease}
+.wave-image:hover .image-arrow,.style-card-image:hover .style-card-arrow{transform:translate(3px,-3px)}
+.button span,.nav-cta span,.text-link span{display:inline-block;transition:transform .3s ease}
+.button:hover span,.nav-cta:hover span,.text-link:hover span{transform:translate(4px,-2px)}
+@keyframes hero-image-breathe{from{transform:scale(1)}to{transform:scale(1.045)}}
+@keyframes caption-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){
+  .motion-heading,.motion-item{opacity:1;transform:none;filter:none;transition:none}
+  .motion-heading em{background-size:100% 100%;transition:none}
+  .hero-visual .hero-image img,.hero-caption{animation:none}
+  .wave-image img,.style-card-image img,.wave-image .image-arrow,.style-card-arrow,.button span,.nav-cta span,.text-link span{transition:none}
+}
