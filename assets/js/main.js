@@ -144,3 +144,35 @@ if (year) year.textContent = new Date().getFullYear();
 
   [...headings, ...items].forEach((el) => revealObserver.observe(el));
 })();
+
+
+// Send appointment details to the salon through WhatsApp.
+// This is a request only; the salon must confirm the appointment.
+(() => {
+  const form = document.querySelector("#booking-form");
+  if (!form) return;
+  const dateInput = form.querySelector("#booking-date");
+  const today = new Date();
+  const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  dateInput.min = localToday;
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const details = [
+      "Hello Mmabatho Hairdo Hub, I would like to request an appointment.",
+      "",
+      "Name: " + data.get("name"),
+      "WhatsApp number: " + data.get("phone"),
+      "Service: " + data.get("service"),
+      "Preferred date: " + data.get("date"),
+      "Preferred time: " + data.get("time"),
+      "Additional details: " + (data.get("notes") || "None"),
+      "",
+      "Please let me know if this time is available."
+    ].join("\n");
+    const whatsappUrl = "https://wa.me/27684770146?text=" + encodeURIComponent(details);
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+  });
+})();
