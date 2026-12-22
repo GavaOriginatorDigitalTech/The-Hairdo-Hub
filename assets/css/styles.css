@@ -268,3 +268,10 @@ body{background:var(--paper);color:var(--ink)}
 .floating-whatsapp{display:flex;align-items:center;gap:9px}
 .floating-whatsapp svg{width:21px;height:21px}
 @media(max-width:600px){.booking-fields-row{grid-template-columns:1fr}.contact-panel{padding:24px 19px}.booking-submit{padding:14px 12px;font-size:10px}}
+
+
+/* Supplied brand logo */
+.brand{display:flex;align-items:center;gap:0}
+.brand-logo{display:block;width:150px;height:58px;max-width:100%;object-fit:contain;object-position:left center}
+.footer-brand .brand-logo{width:170px;height:68px;object-position:left center}
+@media(max-width:680px){.brand-logo{width:122px;height:48px}.footer-brand .brand-logo{width:150px;height:60px}}
