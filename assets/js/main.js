@@ -105,3 +105,42 @@ if (year) year.textContent = new Date().getFullYear();
     }
   });
 })();
+
+
+// Gentle scroll reveals for the page's editorial headings and image-led cards.
+(() => {
+  const headings = document.querySelectorAll(
+    ".hero h1, .section-top h2, .about-copy h2, .contact-inner h2"
+  );
+  const items = document.querySelectorAll(
+    ".wave-card, .style-card, .service-row, .faq-grid details"
+  );
+
+  headings.forEach((heading) => heading.classList.add("motion-heading"));
+  items.forEach((item, index) => {
+    item.classList.add("motion-item");
+    item.style.setProperty("--motion-delay", `${(index % 4) * 85}ms`);
+  });
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    headings.forEach((el) => el.classList.add("is-visible"));
+    items.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+
+  if (!("IntersectionObserver" in window)) {
+    headings.forEach((el) => el.classList.add("is-visible"));
+    items.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.14, rootMargin: "0px 0px -45px 0px" });
+
+  [...headings, ...items].forEach((el) => revealObserver.observe(el));
+})();
