@@ -67,3 +67,23 @@ body{background:var(--paper);color:var(--ink)}
 @media(max-width:900px){.wave-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.wave-card,.wave-card.wave-feature,.wave-card:nth-child(2),.wave-card:nth-child(3){grid-column:span 3}.wave-card:nth-child(1){grid-column:span 6}.wave-feature .wave-image{height:350px}.style-gallery{grid-template-columns:repeat(6,minmax(0,1fr))}.style-card,.style-card:nth-child(n){grid-column:span 3}}
 @media(max-width:680px){.hero{padding-top:48px}.hero h1{font-size:clamp(61px,16vw,82px);line-height:.9}.hero-visual{height:370px;margin:0 13px 12px 17px}.hero-image{border-radius:46% 46% 2px 2px}.welcome-strip{padding:20px 22px 23px;display:block}.welcome-strip p{font-size:25px;margin-bottom:6px}.welcome-strip span{font-size:11px}.section{padding:72px 22px}.wave-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 12px}.wave-card,.wave-card.wave-feature,.wave-card:nth-child(1),.wave-card:nth-child(2),.wave-card:nth-child(3){grid-column:span 1}.wave-image,.wave-feature .wave-image{height:225px}.wave-info{display:block}.wave-info h3{font-size:24px}.wave-info>a{display:inline-block;margin-top:10px}.shop-note{display:flex;flex-wrap:wrap}.shop-note .button{margin-left:50px}.service-row{grid-template-columns:32px 1fr;gap:12px}.service-row h3{font-size:24px}.style-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 12px}.style-card,.style-card:nth-child(n){grid-column:span 1}.style-card-image{aspect-ratio:3/4}.style-card-copy h3{font-size:24px}.style-card-copy p{font-size:10px;min-height:50px}.style-gallery-cta{padding:25px}.style-gallery-cta h3{font-size:32px}.about-section{grid-template-columns:1fr}.about-image{height:310px;min-height:0}.about-copy{padding:48px 25px}.about-copy h2{font-size:51px}.contact-inner{grid-template-columns:1fr}.contact-panel{padding:26px}.hero-caption{right:-5px;padding:11px 14px}.hero-caption strong{font-size:20px}}
 @media(max-width:380px){.wave-grid{grid-template-columns:1fr}.wave-card,.wave-card.wave-feature,.wave-card:nth-child(n){grid-column:auto}.wave-image,.wave-feature .wave-image{height:270px}.wave-info{display:block}.style-gallery{grid-template-columns:1fr 1fr}}
+
+
+/* Clickable category photo frames and accessible full-size photo viewer */
+.wave-image,.style-card-image{cursor:zoom-in}
+.wave-image:focus-visible,.style-card-image:focus-visible{outline:3px solid #a64f36;outline-offset:4px}
+.wave-image:after,.style-card-image:after{content:"VIEW PHOTO";position:absolute;left:12px;bottom:12px;padding:7px 10px;background:#fffaf1;color:#334438;font:700 9px/1 Manrope,Arial,sans-serif;letter-spacing:1px;opacity:0;transform:translateY(5px);transition:opacity .2s,transform .2s}
+.wave-image:hover:after,.wave-image:focus-visible:after,.style-card-image:hover:after,.style-card-image:focus-visible:after{opacity:1;transform:translateY(0)}
+.photo-viewer{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:22px;background:rgba(25,25,20,.88);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.photo-viewer.is-open{opacity:1;visibility:visible}
+.photo-viewer-open{overflow:hidden}
+.photo-viewer-panel{position:relative;width:min(900px,100%);max-height:calc(100vh - 44px);overflow:auto;background:#f7f1e7;box-shadow:0 24px 90px rgba(0,0,0,.35)}
+.photo-viewer-image{display:block;width:100%;height:min(68vh,680px);object-fit:contain;background:#211f1b}
+.photo-viewer-caption{padding:18px 24px 21px}
+.photo-viewer-category{display:block;color:#a64f36;font:700 9px/1.4 Manrope,Arial,sans-serif;letter-spacing:1.6px}
+.photo-viewer-title{margin:5px 0 2px;color:#30251f;font:600 32px/1.1 "Cormorant Garamond",Georgia,serif}
+.photo-viewer-caption p{margin:4px 0 0;color:#71645a;font:400 11px/1.6 Manrope,Arial,sans-serif}
+.photo-viewer-close{position:absolute;right:12px;top:12px;z-index:2;width:42px;height:42px;border:0;border-radius:50%;background:#fffaf1;color:#30251f;font:400 30px/1 Arial,sans-serif;cursor:pointer;box-shadow:0 3px 14px #0003}
+.photo-viewer-close:focus-visible{outline:3px solid #a64f36;outline-offset:3px}
+@media(max-width:600px){.photo-viewer{padding:12px}.photo-viewer-panel{max-height:calc(100vh - 24px)}.photo-viewer-image{height:58vh}.photo-viewer-caption{padding:15px 17px 18px}.photo-viewer-title{font-size:27px}}
+@media(hover:none){.wave-image:after,.style-card-image:after{opacity:1;transform:none}}
