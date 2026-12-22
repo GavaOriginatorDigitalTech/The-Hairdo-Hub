@@ -445,3 +445,24 @@ body{background:var(--paper);color:#3c3020}
   .hero h1{font-size:clamp(52px,15vw,70px)}
   .hero-index{right:18px;bottom:17px}
 }
+
+
+/* Keep the landing image clean; move all introductory copy below it */
+.hero{display:block;min-height:min(620px,72svh);padding:0;background-size:cover;background-position:center;background-repeat:no-repeat}
+.hero:before{display:none}
+.hero-copy{display:none}
+.hero-visual{display:none}
+.hero-index{display:none}
+.hair-shelf-intro{max-width:760px;margin:0 auto 64px;text-align:center;padding:0 18px}
+.hair-shelf-intro .eyebrow{justify-content:center}
+.hair-shelf-intro h1{font:500 clamp(48px,6vw,76px)/.98 var(--serif);letter-spacing:-2px;margin:0 0 20px;color:#30251f}
+.hair-shelf-intro h1 em{color:#986713}
+.hair-shelf-intro>p:not(.eyebrow){max-width:660px;margin:0 auto;color:#51432f;font-size:14px;line-height:1.9}
+.hair-shelf-intro .hero-actions{justify-content:center;margin-top:26px}
+@media(max-width:680px){
+ .hero{min-height:52svh}
+ .hair-shelf-intro{margin-bottom:46px;padding:0 4px}
+ .hair-shelf-intro h1{font-size:clamp(45px,13vw,62px)}
+ .hair-shelf-intro>p:not(.eyebrow){font-size:12px}
+ .hair-shelf-intro .hero-actions{align-items:center}
+}
