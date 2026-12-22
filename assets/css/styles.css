@@ -400,3 +400,48 @@ body{background:var(--paper);color:#3c3020}
  .nav .nav-cta{color:#fffaf0}
 }
 @media(prefers-reduced-motion:reduce){.hero-logo-panel img{animation:none}}
+
+
+/* Full-bleed landing background: show the supplied artwork as the hero image */
+.hero{
+  display:block;
+  max-width:none;
+  min-height: min(760px, calc(100svh - 110px));
+  padding:clamp(48px,7vw,88px) max(22px,calc((100% - 1170px)/2));
+  background-image:url("../../75d2f30e-5af4-4d55-b254-2eba7bac50f2.png");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  position:relative;
+  isolation:isolate;
+}
+.hero:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:rgba(24,18,10,.18);
+}
+.hero-copy{
+  width:min(100%,560px);
+  padding:clamp(24px,4vw,48px);
+  background:rgba(250,245,232,.94);
+  border:1px solid rgba(213,170,77,.85);
+  box-shadow:0 18px 55px rgba(24,18,10,.18);
+}
+.hero-visual{display:none}
+.hero-index{left:auto;right:28px;bottom:22px;color:#fff4dc}
+.hero h1{color:#30251f}
+.hero h1 em{color:#986713}
+.hero-intro{color:#51432f}
+.hero-note{color:#66522e}
+@media(max-width:680px){
+  .hero{
+    min-height:calc(100svh - 98px);
+    padding:36px 18px 62px;
+    background-position:center;
+  }
+  .hero-copy{width:100%;padding:25px 21px}
+  .hero h1{font-size:clamp(52px,15vw,70px)}
+  .hero-index{right:18px;bottom:17px}
+}
