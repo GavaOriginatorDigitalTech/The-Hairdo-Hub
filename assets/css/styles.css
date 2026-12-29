@@ -531,3 +531,86 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 @media(max-width:390px){.wave-grid{grid-template-columns:1fr}.wave-feature{grid-column:auto}.wave-feature .wave-image,.wave-image{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+
+/* Gava-quality refinement: distinct Mmabatho boutique identity */
+:root{
+  --paper:#faf5f0;
+  --white:#fffdf9;
+  --ink:#33252c;
+  --muted:#75656b;
+  --wine:#71364f;
+  --rose:#c98291;
+  --blush:#f0dfe2;
+  --line:#e6d6d7;
+}
+body{background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+::selection{background:#71364f;color:#fffdf9}
+.announcement{background:#392832;color:#fff8f4}
+.announcement span{color:#e7b8bd}
+.header{background:rgba(250,245,240,.96);border-bottom:1px solid #e6d6d7;box-shadow:0 5px 22px rgba(51,37,44,.035)}
+.nav{color:#493640}
+.nav>a:not(.nav-cta):hover{color:#9b526c}
+.nav-cta{background:#71364f;color:#fffdf9;border-radius:3px}
+.nav-cta:hover{background:#51263a}
+.hero{background:#f1e2e1}
+.hero .hero-full-image{max-height:760px;object-fit:cover;object-position:center}
+.welcome-strip{max-width:1240px;border-color:#e4cfd3;padding-top:27px;padding-bottom:29px}
+.welcome-strip p{color:#71364f;font-size:clamp(24px,3vw,31px)}
+.welcome-strip span{color:#71616a}
+.salon-signature{
+  max-width:1170px;margin:0 auto;padding:28px 30px 34px;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
+}
+.salon-signature>div{display:flex;align-items:center;gap:13px;padding:15px 16px;background:#fffdf9;border:1px solid #eadadd}
+.signature-mark{width:35px;height:35px;flex:0 0 35px;border-radius:50%;display:grid;place-items:center;background:#f1e1e4;color:#71364f;font:600 13px "Cormorant Garamond",Georgia,serif}
+.salon-signature p{margin:0;display:grid;gap:2px}
+.salon-signature strong{font:600 15px "Cormorant Garamond",Georgia,serif;color:#49313d}
+.salon-signature small{font:500 9px Manrope,Arial,sans-serif;color:#786970;line-height:1.5}
+.eyebrow,.product-number{color:#8c4963}
+.hair-shelf-intro h1{color:#33252c}
+.hair-shelf-intro h1 em,.section-top h2 em{color:#8b4560}
+.button-dark{background:#71364f;border-color:#71364f;color:#fffdf9}
+.button-dark:hover{background:#51263a}
+.text-link{color:#71364f;border-color:#c98291}
+.wave-image,.style-card-image{background:#f0dfe2}
+.wave-image img,.style-card-image img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s ease}
+.wave-image:hover img,.style-card-image:hover img{filter:saturate(1.04)}
+.wave-info h3,.style-card-copy h3{color:#392832}
+.wave-info>a,.service-row>a,.style-card-copy>a{color:#71364f;border-color:#c98291}
+.shop-note{background:#f3e7e7;border-color:#e6cdd3;border-left:3px solid #8b4560}
+.shop-note-icon,.style-card-arrow{background:#71364f;color:#fffdf9}
+.services-section,.about-section{background:#f0e3e2}
+.service-list,.service-row,.faq-grid details{border-color:#e0cbd0}
+.service-row h3{color:#49313d}
+.style-card{border-color:#eadadd;box-shadow:0 10px 28px rgba(65,39,51,.055)}
+.style-card:hover{box-shadow:0 18px 38px rgba(65,39,51,.11)}
+.style-card-number{color:#71364f}
+.style-gallery-cta{background:#ead5d9}
+.style-gallery-cta h3 em{color:#8b4560}
+.about-copy h2 em{color:#8b4560}
+.contact-section{background:#492b3a}
+.contact-inner h2 em{color:#efc6ce}
+.contact-panel{border:1px solid #eadadd;box-shadow:0 18px 55px rgba(35,20,29,.16)}
+.panel-label,.email-link,.contact-whatsapp-link{color:#71364f}
+.booking-field input,.booking-field select,.booking-field textarea{border-color:#e1cbd1;background:#fffdf9;border-radius:3px}
+.booking-field input:focus,.booking-field select:focus,.booking-field textarea:focus{border-color:#8b4560;box-shadow:0 0 0 3px #c9829130}
+.booking-submit{background:#71364f;border-color:#71364f}
+.booking-submit:hover{background:#51263a}
+.footer{background:#30232c;color:#fff8f4}
+.footer-main>p,.footer-contact{color:#e2d2d7}
+.footer-bottom{border-color:#ffffff2b;color:#d4c1c8}
+.floating-whatsapp{background:#71364f;color:#fffdf9;border:1px solid #71364f;box-shadow:0 10px 30px rgba(48,35,44,.2);border-radius:3px}
+.floating-whatsapp:hover{background:#51263a}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #b76d83;outline-offset:3px}
+@media(max-width:900px){.salon-signature{padding-left:24px;padding-right:24px}}
+@media(max-width:680px){
+  .salon-signature{grid-template-columns:1fr;gap:9px;padding:20px 22px 27px}
+  .salon-signature>div{padding:12px 14px}
+  .hero .hero-full-image{object-fit:cover;min-height:0}
+  .welcome-strip p{font-size:25px}
+  .contact-section{background:#492b3a}
+}
+@media(prefers-reduced-motion:reduce){
+  .wave-image img,.style-card-image img{transition:none}
+}
