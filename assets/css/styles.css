@@ -614,3 +614,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(prefers-reduced-motion:reduce){
   .wave-image img,.style-card-image img{transition:none}
 }
+
+
+/* Gentle motion for the signature phrase */
+.hair-shelf-intro h1 em{
+  display:inline-block;
+  transform-origin:center;
+  animation:feels-like-you-float 3.8s ease-in-out infinite;
+  will-change:transform;
+}
+@keyframes feels-like-you-float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-7px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .hair-shelf-intro h1 em{animation:none;transform:none;will-change:auto}
+}
